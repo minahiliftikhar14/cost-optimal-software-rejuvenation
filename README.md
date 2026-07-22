@@ -9,7 +9,7 @@ An empirical research prototype implementing a Markov Decision Process (MDP) and
 Modern real-time machine learning architectures experience runtime software aging (e.g., memory leaks, resource exhaustion) and operational model drift. Traditional rejuvenation strategies often rely on fixed time intervals or static thresholds, leading to unnecessary downtime or catastrophic failures.
 
 This project proposes a two-tier decision-making framework:
-1. **Telemetry & State Classifier (I-Part)**: Classifies continuous infrastructure metrics (RAM utilization, model inference accuracy) into discrete operational states (`HEALTHY`, `DEGRADED`, `FAILED`).
+1. **Telemetry & State Classifier (EYE-Part)**: Classifies continuous infrastructure metrics (RAM utilization, model inference accuracy) into discrete operational states (`HEALTHY`, `DEGRADED`, `FAILED`).
 2. **Markov/Bellman Decision Engine (Brain-Part)**: Evaluates long-term operational costs using stochastic transition probabilities and selects the cost-optimal action (Proactive Rejuvenation vs. Continued Maintenance) in real time.
 
 ---
