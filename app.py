@@ -69,7 +69,7 @@ st.markdown("---")
 col1, col2 = st.columns([1, 2])
 
 with col1:
-    st.subheader("📊 Live Telemetry Inputs")
+    st.subheader(" Live Telemetry Inputs")
     ram = st.slider("RAM Usage (%)", 40.0, 100.0, 60.0)
     accuracy = st.slider("ML Model Accuracy (%)", 60.0, 100.0, 98.0)
     
@@ -82,12 +82,12 @@ with col1:
     st.metric(label="Detected System State", value=state_names[current_state])
     
     if action == 1:
-        st.error(f"🚨 **BRAIN DECISION: RESTART SYSTEM**\n\nOptimal Expected Cost: **${expected_cost:.2f}**")
+        st.error(f" **BRAIN DECISION: RESTART SYSTEM**\n\nOptimal Expected Cost: **${expected_cost:.2f}**")
     else:
-        st.success(f"✅ **BRAIN DECISION: MAINTAIN PIPELINE**\n\nOptimal Expected Cost: **${expected_cost:.2f}**")
+        st.success(f" **BRAIN DECISION: MAINTAIN PIPELINE**\n\nOptimal Expected Cost: **${expected_cost:.2f}**")
 
 with col2:
-    st.subheader("📈 Live Aging Simulation (15 Time Steps)")
+    st.subheader(" Live Aging Simulation (15 Time Steps)")
     if st.button("▶️ Run Automated Simulation"):
         sim_ram = 60.0
         sim_acc = 98.0
