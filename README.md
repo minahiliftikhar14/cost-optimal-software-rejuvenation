@@ -53,14 +53,17 @@ cost-optimal-software-rejuvenation/
 ├── LICENSE               # MIT License
 └── README.md             # Project documentation
 
-🚀 Installation & Local Run
-Prerequisites
+## 🚀 Installation & Local Run
+
+### Prerequisites
 Ensure Python 3.8+ is installed on your system.
-1.Clone the repository
-git clone [https://github.com/minahiliftikhar14/cost-optimal-software-rejuvenation.git](https://github.com/minahiliftikhar14/cost-optimal-software-rejuvenation.git)
-cd cost-optimal-software-rejuvenation
-2.Install dependencies:
+
+### Steps
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/minahiliftikhar14/cost-optimal-software-rejuvenation.git](https://github.com/minahiliftikhar14/cost-optimal-software-rejuvenation.git)
+   cd cost-optimal-software-rejuvenation
+1.Install dependencies:
 pip install -r requirements.txt
-Launch the interactive dashboard:
+2.Launch the interactive dashboard:
 streamlit run app.py
-****
